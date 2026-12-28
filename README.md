@@ -28,6 +28,6 @@ This study investigates how Structured and Unstructured prompting and participan
 ## Evaluation
 
 - **Semantic Traceability Jaccard (STJ):** TP / (TP + FP + FN) × 100.
-- **Human Refinement Time (HRT):** T3 − T2, representing elapsed time from review start to final submission, not active human effort.
+- **Human Refinement Time (HRT):** T3 − T2, representing elapsed time from review start to final submission.
 
 Refer to the thesis for the detailed methodology, scoring procedures, results and limitations. Research data should be handled in accordance with applicable ethical and data-protection requirements.

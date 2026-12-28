@@ -1,0 +1,93 @@
+{
+  "version": "project-plan-appendix-c-binary-v2",
+  "status": "Matches the project plan Appendix C pre-pilot instrument; requires independent review and pilot testing before freezing",
+  "rules": [
+    "Score meaning across the user story and acceptance criteria together; equivalent wording is valid.",
+    "C = correctly represented (TP). M = not correctly represented (FN), including absent, incomplete, or conflicting meaning. No fractional credit.",
+    "Record each distinct unsupported or contradictory assertion separately as an FP; count repeated assertions once.",
+    "A missing requirement alone is not an FP. Link related requirement IDs where relevant.",
+    "Give evidence or an explanation for every judgment. Review and pilot this instrument before main collection."
+  ],
+  "tasks": {
+    "A": [
+      {
+        "id": "A1",
+        "meaning": "Assignment identifies required product, location, and quantity"
+      },
+      {
+        "id": "A2",
+        "meaning": "Worker scans storage location"
+      },
+      {
+        "id": "A3",
+        "meaning": "System validates location against assignment"
+      },
+      {
+        "id": "A4",
+        "meaning": "Worker scans product"
+      },
+      {
+        "id": "A5",
+        "meaning": "System validates product against assignment"
+      },
+      {
+        "id": "A6",
+        "meaning": "Incorrect location/product produces rejection and prevents confirmation"
+      },
+      {
+        "id": "A7",
+        "meaning": "Worker enters picked quantity"
+      },
+      {
+        "id": "A8",
+        "meaning": "Picked quantity cannot exceed requested quantity"
+      },
+      {
+        "id": "A9",
+        "meaning": "Validated pick can be confirmed"
+      }
+    ],
+    "B": [
+      {
+        "id": "B1",
+        "meaning": "Shipping assignment exists for packed/picked order"
+      },
+      {
+        "id": "B2",
+        "meaning": "Assignment identifies relevant shipping information"
+      },
+      {
+        "id": "B3",
+        "meaning": "Worker scans package"
+      },
+      {
+        "id": "B4",
+        "meaning": "Package is validated against order"
+      },
+      {
+        "id": "B5",
+        "meaning": "System verifies order is ready for shipment"
+      },
+      {
+        "id": "B6",
+        "meaning": "Worker scans shipping lane"
+      },
+      {
+        "id": "B7",
+        "meaning": "Lane is validated against assigned carrier"
+      },
+      {
+        "id": "B8",
+        "meaning": "Invalid information prevents shipment"
+      },
+      {
+        "id": "B9",
+        "meaning": "Valid shipment can be confirmed"
+      },
+      {
+        "id": "B10",
+        "meaning": "Order is recorded as shipped"
+      }
+    ]
+  }
+}

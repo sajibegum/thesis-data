@@ -1,0 +1,17 @@
+{
+  "version": "project-plan-appendix-a-v1",
+  "scenarios": {
+    "A": {
+      "title": "Order Picking",
+      "text": "A warehouse worker receives a picking assignment containing a product, storage location, and required quantity. The worker must first scan the storage location and then scan the product. The system must verify that both the location and product match the picking assignment. If either is incorrect, the system must inform the worker and prevent confirmation. When the correct product has been scanned, the worker enters the picked quantity. The quantity cannot exceed the requested quantity. After all information has been validated, the worker can confirm the pick."
+    },
+    "B": {
+      "title": "Outbound Shipping",
+      "text": "When an order has been fully picked and packed, the system creates a shipping assignment containing the order number, shipping method, carrier, destination, and assigned shipping lane. The worker scans the package and the shipping lane. The system verifies that the package belongs to the assigned order, that the order is ready for shipment, and that the shipping lane matches the assigned carrier. Incorrect information must prevent shipment confirmation. After validation, the worker confirms the shipment and the order is recorded as shipped."
+    }
+  },
+  "prompts": {
+    "Structured": "Using the requirement scenario below, complete these steps:\n\n1. Analyze the scenario and identify the actor, goal, business purpose, functional rules, validation conditions, and error conditions.\n2. Create one user story using the format “As a [role], I want [goal], so that [purpose].”\n3. Create appropriate acceptance criteria using Given–When–Then format.\n4. Verify that each acceptance criterion relates to the user story, that all stated requirements are represented, and that no requirements unsupported by the scenario have been introduced.",
+    "Unstructured": "Using the requirement scenario below, analyze the scenario and identify the actor, goal, business purpose, functional rules, validation conditions, and error conditions. Create one user story using the format “As a [role], I want [goal], so that [purpose].” Create appropriate acceptance criteria using Given–When–Then format. Verify that each acceptance criterion relates to the user story, that all stated requirements are represented, and that no requirements unsupported by the scenario have been introduced."
+  }
+}
